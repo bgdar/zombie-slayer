@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://kfwlmym0bm1o"]
+
+[ext_resource type="Script" uid="uid://b66owc2soqjit" path="res://scripts/area/zombie-spawn.gd" id="1_spg1d"]
+[ext_resource type="PackedScene" uid="uid://b7vd86qotegmj" path="res://objetcs/karakter/zombie-anggry.tscn" id="2_jjch8"]
+
+[node name="ZombieSpawn" type="Node3D" unique_id=1761100548]
+script = ExtResource("1_spg1d")
+zombiesAnggry = ExtResource("2_jjch8")
+
+[node name="Timer" type="Timer" parent="." unique_id=596561419]
+wait_time = 2.0
+one_shot = true
+autostart = true
+
+[node name="Label3D" type="Label3D" parent="." unique_id=670614247]
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

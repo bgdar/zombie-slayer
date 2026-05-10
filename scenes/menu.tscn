@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://qnr8jow8yn01"]
+
+[node name="Menu" type="Node2D" unique_id=605351452]
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=523598242]
+
+[node name="Button" type="Button" parent="CanvasLayer" unique_id=713875681]
+offset_left = 559.0
+offset_top = 558.0
+offset_right = 605.0
+offset_bottom = 589.0
+text = "Start"
+
+[node name="Label" type="Label" parent="CanvasLayer" unique_id=1737629899]
+offset_left = 443.0
+offset_top = 99.0
+offset_right = 561.0
+offset_bottom = 122.0
+text = "Zombie Slayyer"

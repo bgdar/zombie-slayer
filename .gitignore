@@ -1,0 +1,8 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+
+
+# model 
+./models/karakter/karacter-blt/
+/models/karakter/karacter-blt/

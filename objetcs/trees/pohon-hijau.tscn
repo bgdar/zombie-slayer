@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://b1t8bkwvrcoma"]
+
+[ext_resource type="PackedScene" uid="uid://diopdoschuln1" path="res://models/pinetree.glb" id="1_xeknq"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_6ky4e"]
+height = 3.234
+
+[node name="pohon" type="StaticBody3D" unique_id=741446226]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=940653700]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5738863, 0)
+shape = SubResource("CapsuleShape3D_6ky4e")
+
+[node name="pinetree" parent="." unique_id=383298214 instance=ExtResource("1_xeknq")]
